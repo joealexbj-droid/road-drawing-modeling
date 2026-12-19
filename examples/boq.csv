@@ -1,0 +1,5 @@
+code,name,unit,boq_qty,drawing_qty,unit_price,category
+100-1,合成路基填方,m3,10000,9980,25,normal
+200-1,合成扩大基础,m3,800,640,300,normal
+300-1,合成换填料,m3,5000,,57,normal
+400-1,合成暂估价项,项,1,,100000,contract
