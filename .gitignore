@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+# 真实项目数据永不进仓
+*.ifc
+!examples/synth.ifc
+*.dwg
+*.pdf
+*.xlsx
+*.db
